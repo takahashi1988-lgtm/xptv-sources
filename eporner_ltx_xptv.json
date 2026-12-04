@@ -1,36 +1,14 @@
 {
   "sites": [
     {
-      "name": "Eporner LTX Tag",
+      "key": "eporner_ltx",
+      "name": "Eporner LTX",
       "type": 3,
-      "api": "csp_eporner_ltx",
-      "ext": "https://raw.githubusercontent.com/yourname/yourrepo/main/eporner_ltx.js",
-      "note": "静态列表版 - 请自行托管JS或使用下面的视频列表"
+      "api": "csp_XPath",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "ext": "https://raw.githubusercontent.com/takahashi1988-lgtm/xptv-sources/main/eporner_ltx_static.json"
     }
-  ],
-  "videos": [
-    {"vod_name": "DASD321 LTX K0h4ru 5u2uk1 Bondage Queen", "vod_id": "https://jp.eporner.com/video-LDPQXsgPS18/dasd321-ltx-k0h4ru-5u2uk1-bondage-queen/", "vod_pic": "https://static-ca-cdn.eporner.com/thumbs/static4/1/19/191/19104284/10_240.jpg"},
-    {"vod_name": "(Chi LTX) A Middle-aged Man, Lured By His Mistress... Kasui Jun", "vod_id": "https://jp.eporner.com/video-TrPugslkH2J/chi-ltx-a-middle-aged-man-lured-by-his-mistress-found-himself-sinking-deep-into-a-quagmire-kasui-jun/", "vod_pic": "https://static-ca-cdn.eporner.com/thumbs/static4/1/19/191/19110698/12_240.jpg"},
-    {"vod_name": "LTX-98T Semen Marked By Her Perverted Boss", "vod_id": "https://jp.eporner.com/video-k06fpvayH5Y/ltx-98t-semen-marked-by-her-perverted-boss/", "vod_pic": "https://static-ca-cdn.eporner.com/thumbs/static4/1/19/190/19000373/14_240.jpg"},
-    {"vod_name": "LTX 98T M8I8D1A MOinoueMO", "vod_id": "https://jp.eporner.com/video-A7TjNh9eBhC/ltx-98t-m8i8d1a-moinouemo/", "vod_pic": "https://static-ca-cdn.eporner.com/thumbs/static4/1/19/191/19103495/13_240.jpg"},
-    {"vod_name": "LTX 98T A Hot Assed Female Teacher Seduces Otaku Student", "vod_id": "https://jp.eporner.com/video-et4LL8PtcWz/ltx-98t-a-hot-assed-female-teacher-seduces-otaku-student-with-her-big-ass-and-makes-him-sniff-her-steamy-pantyhose-clad-beautiful-legs-and-anal-hole/", "vod_pic": "https://static-ca-cdn.eporner.com/thumbs/static4/1/19/190/19007360/14_240.jpg"},
-    {"vod_name": "S D A B045【SOD Create-LTX】", "vod_id": "https://jp.eporner.com/video-BPXqUzkMASi/s-d-a-b045-sod-create-ltx/", "vod_pic": "https://static-ca-cdn.eporner.com/thumbs/static4/1/19/190/19047156/8_240.jpg"},
-    {"vod_name": "S N O S250【Miru S1 NO.1 STYLE LTX】", "vod_id": "https://jp.eporner.com/video-TS19vP4Uxgy/s-n-o-s250-miru-s1-no-1-style-ltx/", "vod_pic": "https://static-ca-cdn.eporner.com/thumbs/static4/1/19/190/19029982/13_240.jpg"},
-    {"vod_name": "XP F E S0.9.1【Idea Pocket-LTX】", "vod_id": "https://jp.eporner.com/video-hpoYkmAG10Z/xp-f-e-s0-9-1-idea-pocket-ltx/", "vod_pic": "https://static-ca-cdn.eporner.com/thumbs/static4/1/19/191/19116299/3_240.jpg"},
-    {"vod_name": "S N O S380【S1 NO.1 STYLE-LTX】", "vod_id": "https://jp.eporner.com/video-XA2Av78IzzY/s-n-o-s380-s1-no-1-style-ltx/", "vod_pic": "https://static-ca-cdn.eporner.com/thumbs/static4/1/19/190/19086526/12_240.jpg"},
-    {"vod_name": "LTX-98T [S1 X MOODYZ Popular Series] Quick Cum Sensitive SEX 4", "vod_id": "https://jp.eporner.com/video-1zmPYK7slNR/ltx-98t-s1-x-moodyz-popular-series-quick-cum-sensitive-sex-4/", "vod_pic": "https://static-ca-cdn.eporner.com/thumbs/static4/1/19/190/19007341/5_240.jpg"},
-    {"vod_name": "S N O S321【Shidou Rui S1 NO.1 STYLE LTX】", "vod_id": "https://jp.eporner.com/video-qSo9IZtIMjU/s-n-o-s321-shidou-rui-s1-no-1-style-ltx/", "vod_pic": "https://static-ca-cdn.eporner.com/thumbs/static4/1/19/190/19039057/15_240.jpg"},
-    {"vod_name": "HMN-817 LTX Jun Kasui", "vod_id": "https://jp.eporner.com/video-pEHC6VqAFFF/hmn-817-ltx-jun-kasui/", "vod_pic": "https://static-ca-cdn.eporner.com/thumbs/static4/1/18/189/18901067/12_240.jpg"},
-    {"vod_name": "UMR Jasna LTX Yoshizawa Akaho S*N*I*S-286", "vod_id": "https://jp.eporner.com/video-oKyVDAu0H68/umr-jasna-ltx-yoshizawa-akaho-s-n-i-s-286-pussy-wide-open-omanko-kupaa/", "vod_pic": "https://static-ca-cdn.eporner.com/thumbs/static4/1/18/189/18987150/13_240.jpg"},
-    {"vod_name": "LTX 98T 9I8P3X MUGI KARI", "vod_id": "https://jp.eporner.com/video-rISvSJULYiw/ltx-98t-9i8p3x-mugi-kari/", "vod_pic": "https://static-ca-cdn.eporner.com/thumbs/static4/1/19/190/19074880/3_240.jpg"},
-    {"vod_name": "MIDV 250 UC LTX", "vod_id": "https://jp.eporner.com/video-ueR4wjbAX15/midv-250-uc-ltx/", "vod_pic": "https://static-ca-cdn.eporner.com/thumbs/static4/1/19/190/19059163/15_240.jpg"},
-    {"vod_name": "LTX Rei S*T*A*R*x766", "vod_id": "https://jp.eporner.com/video-k3SUeQK5ucY/ltx-rei-s-t-a-r-x766/", "vod_pic": "https://static-ca-cdn.eporner.com/thumbs/static4/1/19/190/19077669/7_240.jpg"},
-    {"vod_name": "S O N E290【Nagi Hikaru S1 NO.1 STYLE LTX】", "vod_id": "https://jp.eporner.com/video-T5FNoT647ve/s-o-n-e290-nagi-hikaru-s1-no-1-style-ltx/", "vod_pic": "https://static-ca-cdn.eporner.com/thumbs/static4/1/19/190/19085450/1_240.jpg"},
-    {"vod_name": "CAWB 012 LTX", "vod_id": "https://jp.eporner.com/video-Z09l05Sjguh/cawb-012-ltx/", "vod_pic": "https://static-ca-cdn.eporner.com/thumbs/static4/1/18/189/18923648/5_240.jpg"},
-    {"vod_name": "FHDSOE454UC-LTX AOI SORA", "vod_id": "https://jp.eporner.com/video-AXokOcO5jSk/fhdsoe454uc-ltx-aoi-sora/", "vod_pic": "https://static-ca-cdn.eporner.com/thumbs/static4/1/18/188/18880308/13_240.jpg"},
-    {"vod_name": "LTX 1080x Super Close Up Full Nude Angles", "vod_id": "https://jp.eporner.com/video-vPs8MEFyjo7/ltx-1080x-super-close-up-full-nude-angles-capturing-every-inch-of-her-ultimate-mochi-smooth-fair-skinned-body-s-climax-big-tits-and-huge-ass/", "vod_pic": "https://static-ca-cdn.eporner.com/thumbs/static4/1/18/189/18986404/3_240.jpg"},
-    {"vod_name": "LTX KV-179 Asahi Mizuno", "vod_id": "https://jp.eporner.com/video-pgYsx38B0sQ/ltx-kv-179-asahi-mizuno/", "vod_pic": "https://static-ca-cdn.eporner.com/thumbs/static4/1/19/190/19032768/8_240.jpg"},
-    {"vod_name": "【LTX】Flowing River Rui Shido XT E K.10.2", "vod_id": "https://jp.eporner.com/video-MDzyG4FAI2z/ltx-flowing-river-rui-shido-xt-e-k-10-2/", "vod_pic": "https://static-ca-cdn.eporner.com/thumbs/static4/1/19/191/19118011/9_240.jpg"},
-    {"vod_name": "LTX FHD 60fps MIDA-768 Na Na Yagi", "vod_id": "https://jp.eporner.com/video-5vjIiPQHsLo/ltx-fhd-60fps-mida-768-na-na-yagi/", "vod_pic": "https://static-ca-cdn.eporner.com/thumbs/static4/1/18/189/18957148/4_240.jpg"}
   ]
 }
